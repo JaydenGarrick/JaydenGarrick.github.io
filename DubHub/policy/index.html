@@ -162,23 +162,40 @@
   published is removed from the catalog, and future ones stay out.</p>
 
   <h2 id="privacy"><span class="no">04</span>Privacy</h2>
-  <p>Dub has no accounts, no ads, and no tracking. This section is the app's privacy policy.</p>
+  <p>Dub has no ads or tracking. You can create or import a pack, record a performance
+  and export a movie on your device without a Dub account.</p>
+  <h3>Versions that use Sign in with Apple</h3>
   <ul>
-    <li><strong>Your identity in Dub</strong> is a display name and avatar you choose, plus a
-      signing key created on your device. Publishing and sessions use your iCloud account
-      through Apple's CloudKit; we never see your Apple ID, email, or password.</li>
-    <li><strong>Recordings stay local.</strong> Your dubs live on your device. They leave it
-      only when you export them or share them — to a session's invitees, or as a file you send.</li>
-    <li><strong>Published packs are public.</strong> Publishing puts the pack, its title, your
-      display name, and your publishing identity in the app's shared public database.</li>
-    <li><strong>Reports are stored in that same public database</strong> — including, for
-      copyright reports, the reply address you optionally provide. Don't put anything in a
-      report you wouldn't want visible to other users of the app.</li>
-    <li><strong>Blocks are yours alone.</strong> Blocking a creator or reporting-to-hide a pack
-      is stored on your device and never leaves it.</li>
-    <li><strong>Deletion:</strong> deleting the app removes everything local. To remove a pack
-      you published from the shared catalog, <a href="#contact">contact us</a>.</li>
+    <li><strong>Account.</strong> To use Download, publish a pack or join a shared session,
+      sign in with Apple and choose a username. Dub uses an Apple identifier, a device
+      public key, session credentials and your profile to recognize your account and
+      protect access. Sign-in does not request your name, email address or Apple password.</li>
+    <li><strong>Recordings and shared sessions.</strong> Local performances stay on your
+      device until you share them. Shared sessions upload the scene, recorded lines and
+      participant identifiers so people with access can play and contribute to the scene.
+      Keep invite links private. Anyone with the full link may be able to join.</li>
+    <li><strong>Publishing.</strong> Reviewers can access submitted packs and their details.
+      Once approved, other users can see the pack, your publishing identity and the name
+      you publish under. They can download the pack and record their own performances.</li>
+    <li><strong>Reports and safety.</strong> Dub sends reports, including any description
+      and optional reply address, to the moderation service. These details are available
+      to reviewers. Blocking a creator hides their packs locally. Dub uses technical data
+      such as network addresses, request times and device identifiers to limit abuse.</li>
+    <li><strong>Service providers.</strong> Apple handles sign-in. Fly.io runs the service,
+      Neon stores account and activity records, and Cloudflare handles network requests
+      and stores media for Dub.</li>
+    <li><strong>Deletion.</strong> Choose Delete account in your profile and confirm
+      with Apple to delete your online account, remove your packs from the catalog
+      and end sessions you host. Media cleanup happens separately. Local files, copies
+      others saved and contributions already shared with other hosts may remain.
+      Reports, moderation records and limited security and deletion records may be kept
+      to handle complaints, prevent abuse and verify deletion. Contact us below for help.</li>
   </ul>
+  <h3>Earlier versions using iCloud</h3>
+  <p>Versions using CloudKit rely on your iCloud account for publishing and shared
+  sessions. Published packs and creator details are stored in a shared database.
+  Older reports may include publicly readable descriptions or reply addresses.
+  Avoid including personal details. For removal requests, contact us below.</p>
 
   <h2 id="contact"><span class="no">05</span>Contact</h2>
   <div class="card">
